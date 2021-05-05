@@ -1,9 +1,14 @@
 Welcome to the StreamingMediaServices wiki!
 
 Quick feature overview:
-```
-<iframe src="https://github.com/michaelbarone/StreamingMediaServices/blob/main/00%20Project%20Examples/Streaming_Media_Services_Walkthrough.mp4?raw=true" title="Video Walkthrough"></iframe>
-```
+
+<iframe width="560" height="315"
+src="https://github.com/michaelbarone/StreamingMediaServices/blob/main/00%20Project%20Examples/Streaming_Media_Services_Walkthrough.mp4" 
+frameborder="0" 
+allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen></iframe>
+
+
 ![](https://github.com/michaelbarone/StreamingMediaServices/blob/main/00%20Project%20Examples/library1.jpg)
 
 ![](https://github.com/michaelbarone/StreamingMediaServices/blob/main/00%20Project%20Examples/library2.jpg)
